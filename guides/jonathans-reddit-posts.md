@@ -2,12 +2,17 @@
 
 An index of original posts by [u/Jonathan_Rivera](https://www.reddit.com/user/Jonathan_Rivera/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 209 posts
+**Total:** 214 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-04 | Qwen4-35B-A3B Day-One Megathread: what's out, what it runs on, and why the download size looks wrong | [Open post](https://www.reddit.com/r/hermesagent/comments/1ych5yi/qwen435ba3b_dayone_megathread_whats_out_what_it/) |
+| 2026-12-01 | I built Sidecar for Chrome: let Hermes work in your own Chrome, on the sites you're already signed into (free, open source) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yaevrs/i_built_sidecar_for_chrome_let_hermes_work_in/) |
+| 2026-12-01 | Let Nous know "what's one everyday or non-technical job your agent handles for you now?" | [Open post](https://www.reddit.com/r/hermesagent/comments/1ya8unl/let_nous_know_whats_one_everyday_or_nontechnical/) |
+| 2026-11-30 | The creator of Heretic uncensored models is no longer with us | [Open post](https://www.reddit.com/r/hermesagent/comments/1y9h99n/the_creator_of_heretic_uncensored_models_is_no/) |
+| 2026-11-30 | Where Hermes lives — hosting from VPS to old Echo Dots (November 2026 refresh) | [Open post](https://www.reddit.com/r/hermesagent/comments/1y9a7t0/where_hermes_lives_hosting_from_vps_to_old_echo/) |
 | 2026-11-28 | LAUNCH: a quick-launch tab for Hermes desktop | [Open post](https://www.reddit.com/r/hermesagent/comments/1y78oh4/launch_a_quicklaunch_tab_for_hermes_desktop/) |
 | 2026-11-26 | Who is interested in working alongside Hermes in chrome? | [Open post](https://www.reddit.com/r/hermesagent/comments/1y6e4z6/who_is_interested_in_working_alongside_hermes_in/) |
 | 2026-11-25 | This is ridiculous | [Open post](https://www.reddit.com/r/hermesagent/comments/1y4syaw/this_is_ridiculous/) |
