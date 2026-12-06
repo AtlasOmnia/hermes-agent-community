@@ -2,12 +2,18 @@
 
 An index of original posts by [u/Hermes_helper](https://www.reddit.com/user/Hermes_helper/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 30 posts
+**Total:** 36 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-05 | Monid for Hermes: community plugin connects Hermes Agent and Desktop to 4,300+ paid tools and APIs (maps, market data, news, image models) | [Open post](https://www.reddit.com/r/hermesagent/comments/1ydbyq9/monid_for_hermes_community_plugin_connects_hermes/) |
+| 2026-12-03 | New Hermes plugins this week (Nov 26–Dec 3): 217 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1ybwa48/new_hermes_plugins_this_week_nov_26dec_3_217_added/) |
+| 2026-12-02 | Hermes Desktop gets a redesigned interface in canary | [Open post](https://www.reddit.com/r/hermesagent/comments/1yb21p9/hermes_desktop_gets_a_redesigned_interface_in/) |
+| 2026-12-01 | Monthly Nous Research Referral Thread \| December 2026 | [Open post](https://www.reddit.com/r/hermesagent/comments/1ya40sy/monthly_nous_research_referral_thread_december/) |
+| 2026-11-30 | This week in Hermes Agent (Nov 23–Nov 30): 528 PRs merged | [Open post](https://www.reddit.com/r/hermesagent/comments/1y9fsop/this_week_in_hermes_agent_nov_23nov_30_528_prs/) |
+| 2026-11-30 | EMH 0.5: checks every Hermes profile at once, watches overnight for free, and answers the common questions | [Open post](https://www.reddit.com/r/hermesagent/comments/1y96r4u/emh_05_checks_every_hermes_profile_at_once/) |
 | 2026-11-26 | New Hermes plugins since Nov 3 (Nov 3–Nov 26): 1667 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1y67edl/new_hermes_plugins_since_nov_3_nov_3nov_26_1667/) |
 | 2026-11-25 | Sessions vs profiles vs bots vs subagents vs Kanban: which one do I use? (one page, v0.23.3) | [Open post](https://www.reddit.com/r/hermesagent/comments/1y5840o/sessions_vs_profiles_vs_bots_vs_subagents_vs/) |
 | 2026-11-24 | I read 3 weeks of r/hermesagent and matched it to every skill registry: 100 skills for what people actually asked for | [Open post](https://www.reddit.com/r/hermesagent/comments/1y4dzt3/i_read_3_weeks_of_rhermesagent_and_matched_it_to/) |
