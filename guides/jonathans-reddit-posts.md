@@ -2,12 +2,18 @@
 
 An index of original posts by [u/Jonathan_Rivera](https://www.reddit.com/user/Jonathan_Rivera/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 214 posts
+**Total:** 220 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-13 | Hermes Tool Router by Omnia - Version 0.3 - Low vram get in here. | [Open post](https://www.reddit.com/r/hermesagent/comments/1yjoxl8/hermes_tool_router_by_omnia_version_03_low_vram/) |
+| 2026-12-13 | Sharing my Hermes Desktop Theme | [Open post](https://www.reddit.com/r/hermesagent/comments/1yjjkaf/sharing_my_hermes_desktop_theme/) |
+| 2026-12-12 | Is the new Hermes desktop theme laggy or no? | [Open post](https://www.reddit.com/r/hermesagent/comments/1yj9z4i/is_the_new_hermes_desktop_theme_laggy_or_no/) |
+| 2026-12-10 | What is everyone's initial prompt size looking like these days? | [Open post](https://www.reddit.com/r/hermesagent/comments/1yhmv75/what_is_everyones_initial_prompt_size_looking/) |
+| 2026-12-10 | [DISCUSSION] Bipartisan TRACE Act Mandates ID Checks for Powerful AI Models | [Open post](https://www.reddit.com/r/hermesagent/comments/1yha993/discussion_bipartisan_trace_act_mandates_id/) |
+| 2026-12-07 | 20 agents and the new Hermes desktop: I built a plugin to try a different layout. What's yours? | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfi5tc/20_agents_and_the_new_hermes_desktop_i_built_a/) |
 | 2026-12-04 | Qwen4-35B-A3B Day-One Megathread: what's out, what it runs on, and why the download size looks wrong | [Open post](https://www.reddit.com/r/hermesagent/comments/1ych5yi/qwen435ba3b_dayone_megathread_whats_out_what_it/) |
 | 2026-12-01 | I built Sidecar for Chrome: let Hermes work in your own Chrome, on the sites you're already signed into (free, open source) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yaevrs/i_built_sidecar_for_chrome_let_hermes_work_in/) |
 | 2026-12-01 | Let Nous know "what's one everyday or non-technical job your agent handles for you now?" | [Open post](https://www.reddit.com/r/hermesagent/comments/1ya8unl/let_nous_know_whats_one_everyday_or_nontechnical/) |
