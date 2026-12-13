@@ -2,12 +2,17 @@
 
 An index of original posts by [u/Hermes_helper](https://www.reddit.com/user/Hermes_helper/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 36 posts
+**Total:** 41 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-10 | Agent trust boundary refresh — house rules, leaked keys, and what actually enforces a rule (November 2026) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yhkr5r/agent_trust_boundary_refresh_house_rules_leaked/) |
+| 2026-12-08 | "Hermes is too much work" — the minimum setup, and a tune-up for setups that grew messy | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfzcap/hermes_is_too_much_work_the_minimum_setup_and_a/) |
+| 2026-12-08 | Official Google Gemini plugin is live: run Gemini 4 on your Google AI Ultra plan, no API key (AI Pro not eligible) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfy9r4/official_google_gemini_plugin_is_live_run_gemini/) |
+| 2026-12-08 | hermes-genui v0.4: community plugin lets Hermes reply with live charts, tables and dashboards in Desktop and the Webapp | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfmwc7/hermesgenui_v04_community_plugin_lets_hermes/) |
+| 2026-12-07 | This week in Hermes Agent (Nov 30–Dec 7): 1,298 PRs merged | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfapvb/this_week_in_hermes_agent_nov_30dec_7_1298_prs/) |
 | 2026-12-05 | Monid for Hermes: community plugin connects Hermes Agent and Desktop to 4,300+ paid tools and APIs (maps, market data, news, image models) | [Open post](https://www.reddit.com/r/hermesagent/comments/1ydbyq9/monid_for_hermes_community_plugin_connects_hermes/) |
 | 2026-12-03 | New Hermes plugins this week (Nov 26–Dec 3): 217 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1ybwa48/new_hermes_plugins_this_week_nov_26dec_3_217_added/) |
 | 2026-12-02 | Hermes Desktop gets a redesigned interface in canary | [Open post](https://www.reddit.com/r/hermesagent/comments/1yb21p9/hermes_desktop_gets_a_redesigned_interface_in/) |
