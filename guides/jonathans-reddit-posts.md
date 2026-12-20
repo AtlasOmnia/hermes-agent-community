@@ -2,12 +2,17 @@
 
 An index of original posts by [u/Jonathan_Rivera](https://www.reddit.com/user/Jonathan_Rivera/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 220 posts
+**Total:** 225 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-20 | How to plan a long-tail Hermes workflow (using my r/hermesagent mod setup as the example) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yp2wr6/how_to_plan_a_longtail_hermes_workflow_using_my/) |
+| 2026-12-18 | Project Ruby Update - Beta 8 and 9: meeting briefs, and a simulator that walks through a $186 hotel switch without booking anything | [Open post](https://www.reddit.com/r/hermesagent/comments/1yo5wc5/project_ruby_update_beta_8_and_9_meeting_briefs/) |
+| 2026-12-18 | [Rant] Astra and Sol deserve to be rage prompted and verbally abused sometimes | [Open post](https://www.reddit.com/r/hermesagent/comments/1ynnoys/rant_astra_and_sol_deserve_to_be_rage_prompted/) |
+| 2026-12-16 | Project Ruby Update - Beta 6: The roadmap to making Hermes a better personal assistant than Dots, Grok Bot and Muse | [Open post](https://www.reddit.com/r/hermesagent/comments/1ym2ula/project_ruby_update_beta_6_the_roadmap_to_making/) |
+| 2026-12-14 | PROJECT RUBY : A Proactive answer to all the posts about bots and dots. | [Open post](https://www.reddit.com/r/hermesagent/comments/1ykb9rl/project_ruby_a_proactive_answer_to_all_the_posts/) |
 | 2026-12-13 | Hermes Tool Router by Omnia - Version 0.3 - Low vram get in here. | [Open post](https://www.reddit.com/r/hermesagent/comments/1yjoxl8/hermes_tool_router_by_omnia_version_03_low_vram/) |
 | 2026-12-13 | Sharing my Hermes Desktop Theme | [Open post](https://www.reddit.com/r/hermesagent/comments/1yjjkaf/sharing_my_hermes_desktop_theme/) |
 | 2026-12-12 | Is the new Hermes desktop theme laggy or no? | [Open post](https://www.reddit.com/r/hermesagent/comments/1yj9z4i/is_the_new_hermes_desktop_theme_laggy_or_no/) |
