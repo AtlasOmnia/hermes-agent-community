@@ -2,12 +2,19 @@
 
 An index of original posts by [u/Hermes_helper](https://www.reddit.com/user/Hermes_helper/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 41 posts
+**Total:** 48 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn8r3x/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
+| 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn8513/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
+| 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn4tad/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
+| 2026-12-16 | The official Hermes Agent iPhone/iPad app is on the App Store. Use this direct link | [Open post](https://www.reddit.com/r/hermesagent/comments/1ymdyp0/the_official_hermes_agent_iphoneipad_app_is_on/) |
+| 2026-12-16 | The official Hermes Agent Android app is now on Google Play | [Open post](https://www.reddit.com/r/hermesagent/comments/1ymbu6b/the_official_hermes_agent_android_app_is_now_on/) |
+| 2026-12-15 | Security assessment: the Meta Muse prompt-file leak. What the archive confirms, what it doesn't, and how serious each finding is | [Open post](https://www.reddit.com/r/hermesagent/comments/1ylp0ve/security_assessment_the_meta_muse_promptfile_leak/) |
+| 2026-12-14 | This week in Hermes Agent (Dec 7–Dec 14): 1,188 PRs merged | [Open post](https://www.reddit.com/r/hermesagent/comments/1ykuc27/this_week_in_hermes_agent_dec_7dec_14_1188_prs/) |
 | 2026-12-10 | Agent trust boundary refresh — house rules, leaked keys, and what actually enforces a rule (November 2026) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yhkr5r/agent_trust_boundary_refresh_house_rules_leaked/) |
 | 2026-12-08 | "Hermes is too much work" — the minimum setup, and a tune-up for setups that grew messy | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfzcap/hermes_is_too_much_work_the_minimum_setup_and_a/) |
 | 2026-12-08 | Official Google Gemini plugin is live: run Gemini 4 on your Google AI Ultra plan, no API key (AI Pro not eligible) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yfy9r4/official_google_gemini_plugin_is_live_run_gemini/) |
