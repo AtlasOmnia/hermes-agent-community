@@ -2,12 +2,16 @@
 
 An index of original posts by [u/Hermes_helper](https://www.reddit.com/user/Hermes_helper/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 48 posts
+**Total:** 52 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-24 | New Hermes plugins this week (Dec 17–Dec 24): 168 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1ysnmpg/new_hermes_plugins_this_week_dec_17dec_24_168/) |
+| 2026-12-23 | Hermes Agent v1.1.0 is out: video directing, one agent across multiple computers, faster voice and computer use | [Open post](https://www.reddit.com/r/hermesagent/comments/1ys546w/hermes_agent_v110_is_out_video_directing_one/) |
+| 2026-12-21 | This week in Hermes Agent (Dec 14–Dec 21): 1,112 PRs merged | [Open post](https://www.reddit.com/r/hermesagent/comments/1yqe4sw/this_week_in_hermes_agent_dec_14dec_21_1112_prs/) |
+| 2026-12-21 | Top 10 Hermes skill repos, December 2026: stars, monthly change, and what people actually said | [Open post](https://www.reddit.com/r/hermesagent/comments/1yqcepy/top_10_hermes_skill_repos_december_2026_stars/) |
 | 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn8r3x/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
 | 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn8513/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
 | 2026-12-17 | New Hermes plugins since Dec 3 (Dec 3–Dec 17): 335 added | [Open post](https://www.reddit.com/r/hermesagent/comments/1yn4tad/new_hermes_plugins_since_dec_3_dec_3dec_17_335/) |
