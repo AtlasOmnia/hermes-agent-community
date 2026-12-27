@@ -2,12 +2,15 @@
 
 An index of original posts by [u/Jonathan_Rivera](https://www.reddit.com/user/Jonathan_Rivera/) in [r/hermesagent](https://www.reddit.com/r/hermesagent/). Comments are intentionally excluded.
 
-**Total:** 225 posts
+**Total:** 228 posts
 **Dates:** UTC
 **Ordering:** newest to oldest
 
 | Date | Topic | Reddit post |
 | --- | --- | --- |
+| 2026-12-24 | Project Ruby update: Beta 11.15 is out for Christmas. Here's what she can do now | [Open post](https://www.reddit.com/r/hermesagent/comments/1ysq0yn/project_ruby_update_beta_1115_is_out_for/) |
+| 2026-12-22 | Hugging Face introduces the Local LLM Leaderboard | [Open post](https://www.reddit.com/r/hermesagent/comments/1yracme/hugging_face_introduces_the_local_llm_leaderboard/) |
+| 2026-12-20 | Discussion - Timothée Chalamet on AI guardrails SNL | [Open post](https://www.reddit.com/r/hermesagent/comments/1yprelc/discussion_timothée_chalamet_on_ai_guardrails_snl/) |
 | 2026-12-20 | How to plan a long-tail Hermes workflow (using my r/hermesagent mod setup as the example) | [Open post](https://www.reddit.com/r/hermesagent/comments/1yp2wr6/how_to_plan_a_longtail_hermes_workflow_using_my/) |
 | 2026-12-18 | Project Ruby Update - Beta 8 and 9: meeting briefs, and a simulator that walks through a $186 hotel switch without booking anything | [Open post](https://www.reddit.com/r/hermesagent/comments/1yo5wc5/project_ruby_update_beta_8_and_9_meeting_briefs/) |
 | 2026-12-18 | [Rant] Astra and Sol deserve to be rage prompted and verbally abused sometimes | [Open post](https://www.reddit.com/r/hermesagent/comments/1ynnoys/rant_astra_and_sol_deserve_to_be_rage_prompted/) |
